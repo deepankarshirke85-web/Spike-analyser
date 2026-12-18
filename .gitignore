@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+# footage, uploads and generated analysis
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+uploads/
+results/
+# model weights (downloaded automatically / see README)
+*.pt
+*.task
